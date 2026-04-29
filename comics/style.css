@@ -1,0 +1,45 @@
+body{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+    background-size: 100%;
+    background-repeat: repeat-y;
+    background-image: url(fondo.jpg);
+}
+
+header{
+    display: flex;
+    justify-content: center;
+    width: 100vw;
+    height: 10vh;
+}
+
+.menu{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100vw;
+    height: 90vh;
+}
+
+button{
+    margin: 0px 300px 0px 300px;
+}
+
+.paginas{
+    width: 453px;
+    height: 737px;
+}
+
+.leer{
+    cursor: pointer;
+    font-size: 5vh;
+    border-radius: 100px;
+    display: flex;
+    justify-content: center;
+    font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+
+.leer:hover{
+    color: blue;
+}
